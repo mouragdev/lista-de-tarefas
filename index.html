@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lista de Tarefas</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <span class="icone">✓</span>
+
+            <div>
+                <h1>Lista de tarefas</h1>
+                <p>Organize suas tarefas do dia</p>
+            </div>
+        </header>
+
+
+        <form class="formulario">
+
+            <input
+                type="text"
+                id="tarefa"
+                placeholder="O que você precisa fazer?"
+                autocomplete="off"
+                required
+            >
+
+            <button id="add" type="submit">
+                Adicionar
+            </button>
+
+        </form>
+
+
+        <section class="tarefas">
+
+            <div class="titulo-lista">
+                <h2>Minhas tarefas</h2>
+
+                <!-- <span id="contador">1 tarefa</span> -->
+            </div>
+
+
+            <ul id="listaTarefas">
+
+                <li class="tarefa-item">
+
+                    Tarefa 1
+
+                    <button class="btn-excluir" type="button">
+                        ×
+                    </button>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

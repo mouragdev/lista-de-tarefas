@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    background: #0f1117;
+
+    color: #f1f1f1;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CARD PRINCIPAL */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+
+    padding: 35px;
+
+    background: #181b23;
+
+    border: 1px solid #292d38;
+
+    border-radius: 16px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.icone {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 12px;
+
+    background: #22c55e;
+
+    color: #08120c;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cabecalho h1 {
+    font-size: 25px;
+
+    margin-bottom: 5px;
+}
+
+.cabecalho p {
+    color: #8b919f;
+
+    font-size: 14px;
+}
+
+
+/* FORMULÁRIO */
+
+.formulario {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+}
+
+.formulario input {
+    flex: 1;
+
+    height: 48px;
+
+    padding: 0 16px;
+
+    background: #11141b;
+
+    border: 1px solid #303542;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    color: #fff;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.formulario input::placeholder {
+    color: #686e7c;
+}
+
+.formulario input:focus {
+    border-color: #22c55e;
+
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+.formulario button {
+    height: 48px;
+
+    padding: 0 22px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #22c55e;
+
+    color: #07110a;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.formulario button:hover {
+    background: #2dd66a;
+
+    transform: translateY(-1px);
+}
+
+
+/* TÍTULO DA LISTA */
+
+.titulo-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 12px;
+}
+
+.titulo-lista h2 {
+    font-size: 16px;
+}
+
+/* .titulo-lista span {
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    background: #232731;
+
+    color: #9298a6;
+
+    font-size: 12px;
+} */
+
+
+/* LISTA */
+
+#listaTarefas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    list-style: none;
+}
+
+
+/* ITEM */
+
+.tarefa-item {
+    min-height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 12px 10px 16px;
+
+    background: #11141b;
+
+    border: 1px solid #282c36;
+
+    border-radius: 9px;
+
+    transition: 0.2s;
+
+    color: #e6e8ec;
+
+    font-size: 14px;
+}
+
+.tarefa-item:hover {
+    border-color: #383e4b;
+
+    background: #151820;
+}
+
+
+
+/* BOTÃO EXCLUIR */
+
+.btn-excluir {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #3a1d23;
+
+    color: #f87171;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-excluir:hover {
+    background: #ef4444;
+
+    color: #fff;
+}
+
+
+/* RESPONSIVO */
+
+@media (max-width: 550px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    .formulario {
+        flex-direction: column;
+    }
+
+    .formulario button {
+        width: 100%;
+    }
+}
