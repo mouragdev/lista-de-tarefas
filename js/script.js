@@ -43,7 +43,7 @@ document.getElementById("add").addEventListener("click", () => {
             const item = document.createElement("li");
             item.innerHTML = `${tarefa.descricao} <button class="btn-excluir" type="button" onclick="removerTarefa('${tarefa._id}', event)">×</button>`;
             tarefas.appendChild(item);
-            
+            document.getElementById("nova-tarefa").value = ""
         })
 
 })
